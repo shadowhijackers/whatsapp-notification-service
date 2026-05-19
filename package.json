@@ -1,0 +1,25 @@
+{
+  "name": "whatsapp-notification-service",
+  "version": "1.0.0",
+  "description": "Send WhatsApp text and template messages via Meta Cloud API",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "send:text": "node whatsapp/send-text.js",
+    "send:template": "node whatsapp/send-template.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "whatsapp",
+    "notifications",
+    "cloud-api"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0"
+  }
+}
